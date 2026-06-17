@@ -1,0 +1,63 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+    --text: #425066;
+    --text-h: #0f172a;
+    --muted: #64748b;
+    --bg: #f6f8fc;
+    --accent: #1d4ed8;
+    --accent-soft: rgba(29, 78, 216, 0.1);
+
+    --sans: 'Aptos', 'Segoe UI', 'Trebuchet MS', sans-serif;
+    --heading: 'Segoe UI Variable Display', 'Aptos Display', 'Trebuchet MS', sans-serif;
+
+    font: 17px/1.5 var(--sans);
+    letter-spacing: 0.01em;
+    color-scheme: light;
+    color: var(--text);
+    background:
+      radial-gradient(circle at top left, rgba(255, 255, 255, 0.96), transparent 38%),
+      linear-gradient(135deg, #eef4ff 0%, #f7f7fb 48%, #fff5ea 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+@media (prefers-color-scheme: dark) {
+  margin: 0;
+}
+
+    min-width: 320px;
+    min-height: 100vh;
+    background: inherit;
+  }
+
+  * {
+    box-sizing: border-box;
+#root {
+  width: 1126px;
+  max-width: 100%;
+    min-height: 100vh;
+h1,
+h2 {
+  h1,
+  h2,
+  h3,
+  .brand-mark {
+  color: var(--text-h);
+}
+
+h1 {
+
+  a {
+    color: inherit;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid rgba(29, 78, 216, 0.35);
+    outline-offset: 3px;
+  margin: 0;
+
+code,
+.counter {
+  min-height: 100svh;
